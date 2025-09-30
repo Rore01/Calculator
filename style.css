@@ -1,0 +1,130 @@
+    .box {
+      width: 380px;
+
+      border: 2px solid #2f3747;
+      border-radius: 20px;
+
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: 200px repeat(5, 80px);
+      
+      position: absolute;
+      top: 50px;
+      left: 50px;
+    }
+
+    .cell {
+      border: 2px solid #292E37;
+
+      color: #FFF;
+      background: #2f3747;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-weight: normal;
+      font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .cell:not(.row1):hover{
+      background-color: #0056b3;
+    }
+
+    .row1 {
+    grid-column: 1 / -1;
+
+    background: #292E37;
+    border-radius: 17px 17px 0px 0px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+
+    padding-right: 30px;
+    padding-bottom: 10px;
+
+    font-weight: normal;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.input-line {
+    font-size: 20px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.result-line {
+    font-size: 50px;
+    color: #fff;
+}
+
+
+    .row2{
+      color: #E074F9;
+
+      align-items: center;
+      justify-content: center;
+    }
+
+    .row22{
+      color: #E074F9;
+
+      font-size: 30px;
+
+      align-items: center;
+      justify-content: center;
+      
+    }
+
+    .row23{
+      color: #E074F9;
+
+      font-size: 40px;
+
+      align-items: center;
+      justify-content: center;
+      
+    }
+
+
+    .column4{
+      background-color: #C45ADC;
+
+      font-size: 30px;
+
+      align-items: center;
+      justify-content: center;
+    }
+
+    .column44{
+      background-color: #C45ADC;
+
+      align-items: center;
+      justify-content: center;
+    }
+
+    .tall {
+      grid-row: 5 / span 2;
+      grid-column: 4;
+
+      background-color: #C45ADC;
+
+      border-radius: 0px 0px 17px 0px;
+
+      font-size: 30px;
+
+      align-items: center;
+      justify-content: center;
+    }
+
+    .corner{
+      border-radius: 0px 0px 0px 17px;
+
+      align-items: center;
+      justify-content: center;
+    }
